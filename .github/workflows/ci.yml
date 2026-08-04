@@ -3,9 +3,9 @@ name: DevOps Day 3 CI Pipeline
 # Trigger pipeline on every push or pull request to the main branch
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
   pull_request:
-    branches: [ "master" ]
+    branches: [ "main" ]
 
 jobs:
   build-and-test:
